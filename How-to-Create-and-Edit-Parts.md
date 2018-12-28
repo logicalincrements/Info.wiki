@@ -27,6 +27,10 @@ Specifications depend on the Type o part you have chosen, and are essential to d
 
 You don't normally need to input the units of measure for the fields, as they are already specified in the field labels. If you use characters when only numbers are allowed, you will be notified by the system. 
 
+Example:
+
+![](https://i.imgur.com/CdKK2jv.png)
+
 ## Game Performance (only for graphic cards)
 
 ![](https://i.imgur.com/dp6eEPx.png)
