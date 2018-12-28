@@ -33,7 +33,7 @@ Here you need to input three example games to compare the performance.
 
 ## Notes
 
-https://i.imgur.com/SE93EO2.png
+![](https://i.imgur.com/SE93EO2.png)
 
 Notes are not mandatory, however it's recommended that you load always the warranty information. 
 
