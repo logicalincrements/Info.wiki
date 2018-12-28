@@ -1,0 +1,44 @@
+# Loading Parts information
+
+All parts in LI follow the same formatting: A description, a set of specifications, and notes.
+
+## Part Description
+
+![](https://i.imgur.com/Qif3JID.png)
+
+The description text:
+* Must contain text of always the same size;
+* Can support bold and italics, although it's recommended that they are used sparingly (italics for references and bold for keywords);
+* Should not exceed two paragraphs. 
+
+## Type
+
+![](https://i.imgur.com/lWsm0L4.png)
+
+A "type" of part is mandatory. The system won't allow you to save a part otherwise.
+
+## Specifications
+
+![](https://i.imgur.com/SdoZ6UX.png)
+
+Specifications depend on the Type o part you have chosen, and are essential to describe a part. Although not all of them are mandatory, make sure you load as many specs as you can. 
+
+You don't normally need to input the units of measure for the fields, as they are already specified in the field labels. If you use characters when only numbers are allowed, you will be notified by the system. 
+
+## Game Performance
+
+![](https://i.imgur.com/dp6eEPx.png)
+
+Here you need to input three example games to compare the performance. 
+
+## Notes
+
+https://i.imgur.com/SE93EO2.png
+
+Notes are not mandatory, however it's recommended that you load always the warranty information. 
+
+## Country
+
+![](https://i.imgur.com/ZIXhPfT.png)
+
+The default country is always US. You need to select US to create the first part in a Build.
