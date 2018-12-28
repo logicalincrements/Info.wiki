@@ -74,7 +74,7 @@ Example:
 
 ![](https://i.imgur.com/dp6eEPx.png)
 
-Here you need to input three example games to compare the performance.
+In this area, you need to input three example games to compare the performance. It's recommended that you always use 3 games (and not less). The FPS number is an approximation of the average for a resolution.
 
 Example:
 
