@@ -1,5 +1,14 @@
 All parts in LI follow the same formatting: A description, a type, a set of specifications, and notes.
 
+## Display and Internal Names
+
+![](https://i.imgur.com/Ke5xcPd.png)
+
+Each part has two names, a display one (shown in the Home table, for example) and an internal one (for our own use). The internal name is generally longer, as it doesn't need to fit in smaller spaces like the display does. 
+
+&nbsp;
+&nbsp;
+
 ## Image
 
 ![](https://i.imgur.com/pIS5rxW.png)
