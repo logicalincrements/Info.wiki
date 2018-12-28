@@ -48,3 +48,7 @@ Notes are not mandatory, however it's recommended that you load always the warra
 ![](https://i.imgur.com/ZIXhPfT.png)
 
 The default country is always US. You need to select US to create the first part in a Build.
+
+Example:
+
+![](https://i.imgur.com/CpLk1Rx.png)
