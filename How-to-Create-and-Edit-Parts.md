@@ -55,6 +55,10 @@ Here you need to input three example games to compare the performance.
 
 Notes are not mandatory, however it's recommended that you load always the warranty information. 
 
+Example:
+
+![](https://i.imgur.com/hry2itm.png)
+
 &nbsp;
 &nbsp;
 
