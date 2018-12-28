@@ -1,6 +1,4 @@
-# Loading Parts information
-
-All parts in LI follow the same formatting: A description, a set of specifications, and notes.
+All parts in LI follow the same formatting: A description, a type, a set of specifications, and notes.
 
 ## Part Description
 
@@ -29,7 +27,7 @@ Specifications depend on the Type o part you have chosen, and are essential to d
 
 You don't normally need to input the units of measure for the fields, as they are already specified in the field labels. If you use characters when only numbers are allowed, you will be notified by the system. 
 
-## Game Performance
+## Game Performance (only for graphic cards)
 
 ![](https://i.imgur.com/dp6eEPx.png)
 
