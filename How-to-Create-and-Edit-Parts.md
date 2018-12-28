@@ -44,7 +44,11 @@ Example:
 
 ![](https://i.imgur.com/dp6eEPx.png)
 
-Here you need to input three example games to compare the performance. 
+Here you need to input three example games to compare the performance.
+
+Example:
+
+![](https://i.imgur.com/Dam46vW.png) 
 
 &nbsp;
 &nbsp;
