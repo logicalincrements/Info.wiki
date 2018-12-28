@@ -13,7 +13,7 @@ The description text:
 
 Example:
 
-![](https://imgur.com/BarH0WX)
+![](https://i.imgur.com/BarH0WX.png)
 
 ## Type
 
