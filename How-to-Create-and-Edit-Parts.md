@@ -11,6 +11,10 @@ The description text:
 * Can support bold and italics, although it's recommended that they are used sparingly (italics for references and bold for keywords);
 * Should not exceed two paragraphs. 
 
+Example:
+
+![](https://imgur.com/BarH0WX)
+
 ## Type
 
 ![](https://i.imgur.com/lWsm0L4.png)
