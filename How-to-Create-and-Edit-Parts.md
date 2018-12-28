@@ -2,6 +2,8 @@ All parts in LI follow the same formatting: A description, a type, a set of spec
 
 ## Image
 
+![](https://i.imgur.com/pIS5rxW.png)
+
 The image for a Part needs to be uploaded to the LI server or can come from a seller. These are the requirements:
 * Image should always have white background (no exceptions unless the part can't be represented graphically);
 * Image shouldn't exceed 500px wide;
