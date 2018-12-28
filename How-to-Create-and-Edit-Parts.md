@@ -48,7 +48,7 @@ Here you need to input three example games to compare the performance.
 
 Example:
 
-![](https://i.imgur.com/Dam46vW.png) 
+![](https://i.imgur.com/1H26YCF.png)
 
 &nbsp;
 &nbsp;
