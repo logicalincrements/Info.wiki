@@ -13,11 +13,17 @@ Example:
 
 ![](https://i.imgur.com/BarH0WX.png)
 
+&nbsp;
+&nbsp;
+
 ## Type
 
 ![](https://i.imgur.com/lWsm0L4.png)
 
 A "type" of part is mandatory. The system won't allow you to save a part otherwise.
+
+&nbsp;
+&nbsp;
 
 ## Specifications
 
@@ -31,17 +37,26 @@ Example:
 
 ![](https://i.imgur.com/CdKK2jv.png)
 
+&nbsp;
+&nbsp;
+
 ## Game Performance (only for graphic cards)
 
 ![](https://i.imgur.com/dp6eEPx.png)
 
 Here you need to input three example games to compare the performance. 
 
+&nbsp;
+&nbsp;
+
 ## Notes
 
 ![](https://i.imgur.com/SE93EO2.png)
 
 Notes are not mandatory, however it's recommended that you load always the warranty information. 
+
+&nbsp;
+&nbsp;
 
 ## Country
 
