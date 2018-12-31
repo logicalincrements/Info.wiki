@@ -4,7 +4,7 @@ All parts in LI follow the same formatting: A description, a type, a set of spec
 
 ![](https://i.imgur.com/8b4djmv.png)
 
-Each part has two names, a display one (shown in the Home table, for example) and an internal one (for our own use). The internal name is generally longer, as it doesn't need to fit in smaller spaces like the display does. 
+Each part has two names, a display one (shown in the Home table, for example) and an internal one (for our own use). The internal name is generally longer, as it doesn't need to fit in smaller spaces like the display does, and needs to uniquely describe the part.
 
 Example:
 
