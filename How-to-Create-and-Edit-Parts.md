@@ -38,6 +38,7 @@ The description text:
 * Must contain text of always the same size;
 * Can support bold and italics, although it's recommended that they are used sparingly (italics for references and bold for keywords);
 * Should not exceed two paragraphs. 
+* There shouldn't be any empty lines or white spaces before or after the text.
 
 Example:
 
