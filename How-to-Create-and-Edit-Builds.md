@@ -1,27 +1,30 @@
-All parts in LI follow the same formatting: A description, a type, a set of specifications, and notes.
+All builds in LI follow the same formatting: A title, a description, game performance information and "also great for" information.
 
 ## Name
 
-IMG
+![](https://i.imgur.com/sooUOv8.png)
 
-dekdashjkshdfjsh fklsd fklsd fkdlsjf
+Each build has a name, that then shows up to the let of the contained parts.
 
-Example:
-
-IMG
+![](https://i.imgur.com/2XTp8zU.png)
 
 &nbsp;
 &nbsp;
 
 ## Description
 
-IMG
+![](https://i.imgur.com/HDMpbHS.png)
 
-dekdashjkshdfjsh fklsd fklsd fkdlsjf
+The build description shows when the build is expanded. The description text:
+
+* Must contain text of always the same size;
+* Can support bold and italics, although it's recommended that they are used sparingly (italics for references and bold for keywords);
+* Should not exceed two (short) paragraphs.
+* There shouldn't be any empty lines or white spaces before or after the text.
 
 Example:
 
-IMG
+![](https://i.imgur.com/NYddQ53.png)
 
 &nbsp;
 &nbsp;
