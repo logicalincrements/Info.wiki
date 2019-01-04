@@ -13,6 +13,8 @@ A ticket should always include:
 
 ### Title
 Make it descriptive of the problem, so it's easier to locate when in a list.
+"Problem with the site" is not descriptive
+"FlooberX turns purple when clicked" is descriptive, if FlooberX was a thing
 
 ![](https://i.imgur.com/d6vQ1pA.png)
 
