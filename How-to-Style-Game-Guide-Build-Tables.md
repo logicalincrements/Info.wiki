@@ -6,13 +6,24 @@ Working Demo: https://codepen.io/Yisela/pen/oJEbBQ
 ***
 
 
-Old version:
+Old version, **Table**:
 
 ![](https://i.imgur.com/CJt0OrK.png)
 
 New version:
 
 ![](https://i.imgur.com/Z3ja7RZ.png)
+
+
+***
+
+Old version, **Legend**:
+
+![](https://i.imgur.com/VLQ8Ska.png)
+
+After:
+
+![](https://i.imgur.com/mt0UY3M.png)
 
 
 ***
@@ -54,13 +65,7 @@ Where it was:
 Is now:
 `<table border="1" class="tier-legend">`
 
-Legend example. Before:
 
-![](https://i.imgur.com/VLQ8Ska.png)
-
-After:
-
-![](https://i.imgur.com/mt0UY3M.png)
 
 
 ***
