@@ -16,10 +16,10 @@ These are elements you can reuse in articles for layouting parts and text.
 
 ![](https://s3-us-west-1.amazonaws.com/images.logicalincrements.com/wiki/wiki_layouting__image-text_backend.JPG)
 
-<div class="row">
-<div class="col-md-3">
-<p>&nbsp;<img alt="" src="https://s3-us-west-1.amazonaws.com/images.logicalincrements.com/parts/best-gpu-rtx-2080-ti.jpg" style="width: 80%;" /></p>
-</div>
+`<div class="row">`
+`<div class="col-md-3">`
+`<p>&nbsp;<img alt="" src="https://s3-us-west-1.amazonaws.com/images.logicalincrements.com/parts/best-gpu-rtx-2080-ti.jpg" style="width: 80%;" /></p>`
+`</div>`
 
 `<div class="col-md-6">`
 `<h3><a href="http://www.tkqlhce.com/click-5961731-10440897?sid=0&amp;url=https://www.newegg.com/Product/Product.aspx?Item=N82E16814487402" rel="nofollow" target="_blank">RTX 2080 Ti</a>&nbsp;(200)</h3>`
