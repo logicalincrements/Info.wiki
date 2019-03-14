@@ -1,6 +1,6 @@
 These are elements you can reuse in articles for layouting parts and text.
 
-## Text + Text
+## Headline + Text (using section headers)
 
 Frontend: 
 
