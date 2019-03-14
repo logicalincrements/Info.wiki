@@ -10,7 +10,7 @@ These are elements you can reuse in articles for layouting parts and text.
 
 ## Image + Text
 
-(Example below with Section headline for context)
+(Example below with Section headline for context. For "Runner up" just use the same structure, but with image at 70% instead of 80%, and with H4 instead of H3 for the titles)
 
 ![](https://s3-us-west-1.amazonaws.com/images.logicalincrements.com/wiki/wiki_layouting__image-text.JPG)
 
