@@ -2,9 +2,15 @@ These are elements you can reuse in articles for layouting parts and text.
 
 ## Text + Text
 
+Frontend: 
+
 ![](https://s3-us-west-1.amazonaws.com/images.logicalincrements.com/wiki/wiki_layouting__text-text.JPG)
 
+Backend:
+
 ![](https://s3-us-west-1.amazonaws.com/images.logicalincrements.com/wiki/wiki_layouting__text-text_backend.JPG)
+
+Code:
 
 `<p>Aftermarket HSFs cost money, but are typically much quieter, and have better heat dissipation, meaning you can overclock heavily. If the stock HSF is good enough, you do not need an aftermarket HSF.</p>`
 
@@ -14,9 +20,15 @@ These are elements you can reuse in articles for layouting parts and text.
 
 (Example below with Section headline for context. For "Runner up" just use the same structure, but with image at 70% instead of 80%, and with H4 instead of H3 for the titles)
 
+Frontend: 
+
 ![](https://s3-us-west-1.amazonaws.com/images.logicalincrements.com/wiki/wiki_layouting__image-text.JPG)
 
+Backend:
+
 ![](https://s3-us-west-1.amazonaws.com/images.logicalincrements.com/wiki/wiki_layouting__image-text_backend.JPG)
+
+Code:
 
 `<div class="row">`
 `<div class="col-md-3">`
@@ -41,9 +53,15 @@ These are elements you can reuse in articles for layouting parts and text.
 Please use class `partsInTable`.
 Example: http://angular6.frontend.logicalincrements.com.s3-website-us-west-1.amazonaws.com/build-pc-case-comparison-chart
 
+Frontend: 
+
 ![](https://s3-us-west-1.amazonaws.com/images.logicalincrements.com/wiki/wiki_layouting__table1.JPG)
 
+Backend:
+
 ![](https://s3-us-west-1.amazonaws.com/images.logicalincrements.com/wiki/wiki_layouting__table1_backend.JPG)
+
+Code:
 
 `<table align="left" border="0" cellpadding="10" cellspacing="0" class="partsInTable" style="width: 100%;">`
 	`<tbody>`
