@@ -32,6 +32,11 @@ USAGE
 
 The styles are applied to the Table and to its TDs.
 
+**TABLE CONTAINER**
+
+A new wrapping element is required to make the table scrollable for Mobile. This wrapping element should be used for ALL tables.
+`<table-container>`
+
 **TABLE**
 
 Where it was:
@@ -72,7 +77,8 @@ Is now:
 
 ## CODE
 
-`<table border="1" class="tier-table">`
+`<div class="table-container">`
+   `<table border="1" class="tier-table">`
 	`<tbody>`
 		`<tr>`
 			`<td width="20%"><b>Tier</b></td>`
@@ -194,7 +200,8 @@ Is now:
 			`<td class="smooth">Smooth</td>`
 		`</tr>`
 	`</tbody>`
-`</table>`
+   `</table>`
+`</div>`
 
 ## LEGEND CODE
 
