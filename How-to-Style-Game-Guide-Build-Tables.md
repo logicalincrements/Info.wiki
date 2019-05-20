@@ -281,18 +281,66 @@ p.partFootnote {
 }
 
 
-Legend for Mobile
+**Legend for Mobile**
 
-/* Buy Now Button */
-.buyNowButton {
-    display: inline-block;
-    padding: 8px 24px;
-    background-color: #2a9bf3;
-    color: white;
-    border-radius: 20px;
-   margin-top: 40px;
-}
-.buyNowButton:hover {
-    background-color: #095193;
-    color: white;
-}
+`@media `
+`only screen and (max-width: 760px),`
+`(min-device-width: 768px) and (max-device-width: 1024px)  {`
+  
+  `.tier-legend tr td:first-child { `
+		`text-align: left;`
+    `padding-top: 16px;`
+    `padding-bottom: 4px;`
+    `font-weight: bold;`
+    `font-size: 12px;`
+    `padding-left: 6px;`
+	`}`
+  `.tier-legend tr td:nth-of-type(2) { `
+    `float: left;`
+    `margin-right: 8px;`
+    `height: 14px;`
+    `padding: 4px 6px;`
+	`}`
+   `.tier-legend tr td:nth-of-type(3) { `
+    `padding: 3px 6px;`
+	`}`
+
+	`/* Force table to not behave like a table anymore */`
+	`.tier-legend, .tier-legend thead, .tier-legend tbody, .tier-legend th, .tier-legend td, .tier-legend tr { `
+		`display: block; `
+	`}`
+	
+	`.tier-legend td { `
+		`/* Behave  like a "row" */`
+		`position: relative;`
+		`padding-left: 50%; `
+	`}`
+	
+	`.tier-legend td:before { `
+		`/* Now like a table header */`
+		`position: absolute;`
+		`/* Top/left values mimic padding */`
+		`top: 6px;`
+		`left: 6px;`
+		`width: 45%; `
+		`padding-right: 10px; `
+		`white-space: nowrap;`
+	`}`
+	
+`table.tier-legend {`
+  `width: 95%;`
+`}`
+`}`
+
+`@media `
+`only screen and (max-width: 500px) {`
+
+    `.tier-legend tr td:nth-of-type(2) { `
+      `float: none;`
+    `}`
+  
+    `.tier-legend td { `
+		  `padding-left: none; `
+	  `}`
+  
+`}`
