@@ -211,9 +211,9 @@ Is now:
 			`<td width="20%"><b>Explanation</b></td>`
 		`</tr>`
 		`<tr>`
-			`<td width="20%">Below 20 FPS</td>`
-			`<td width="14%" class="unplayable">Unplayable</td>`
-			`<td width="60%">Jerky animation, &quot;lag&quot; and &quot;stutter&quot;.</td>`
+			`<td>Below 20 FPS</td>`
+			`<td class="unplayable">Unplayable</td>`
+			`<td>Jerky animation, &quot;lag&quot; and &quot;stutter&quot;.</td>`
 		`</tr>`
 		`<tr>`
 			`<td>20-30 FPS</td>`
