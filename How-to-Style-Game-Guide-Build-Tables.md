@@ -35,7 +35,7 @@ The styles are applied to the Table and to its TDs.
 **TABLE CONTAINER**
 
 A new wrapping element is required to make the table scrollable for Mobile. This wrapping element should be used for ALL tables.
-`<table-container>`
+`<div class= "table-container">`
 
 **TABLE**
 
