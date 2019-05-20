@@ -244,3 +244,38 @@ Is now:
 `</table>`
 
 Formatted code in: https://github.com/logicalincrements/frontend-angular6/issues/74
+
+CSS (currently applied in Backend > Custom CSS)
+
+/* PARTS Table -- use class in table element */
+
+.table-container {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -ms-overflow-style: -ms-autohiding-scrollbar;
+}
+
+.partsInTable_container {
+overflow: auto;
+width: 100%;
+}
+
+.partsInTable tr {
+  border-bottom: 1px solid #ccc;
+}
+.partsInTable tr:last-child {
+  border-bottom: 0px;
+}
+
+p.partFootnote {
+    margin-top: 10px;
+    display: inline-block;
+    line-height: 1.1;
+    margin-left: 10px;
+    font-size: 0.9rem;
+}
+
+.partsInTable span {
+   display: block;
+}
