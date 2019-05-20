@@ -279,3 +279,20 @@ p.partFootnote {
 .partsInTable span {
    display: block;
 }
+
+
+Legend for Mobile
+
+/* Buy Now Button */
+.buyNowButton {
+    display: inline-block;
+    padding: 8px 24px;
+    background-color: #2a9bf3;
+    color: white;
+    border-radius: 20px;
+   margin-top: 40px;
+}
+.buyNowButton:hover {
+    background-color: #095193;
+    color: white;
+}
