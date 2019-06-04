@@ -4,6 +4,7 @@ Inside the div, you can have any content, although an H3 headline is recommended
 Classes:
 
 **.infoBox-warning**
+
 **.infoBox-tips**
 
 ## Alert and Information Boxes
