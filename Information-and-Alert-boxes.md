@@ -7,9 +7,15 @@ Classes:
 
 **.infoBox-tips**
 
+**.infoBox-info**
+
 ## Alert and Information Boxes
 
-![](https://s3-us-west-1.amazonaws.com/images.logicalincrements.com/wiki/LI-wiki_infoBoxes.PNG)
+Warning: Red
+Tips: Green
+Info: Blue
+
+
 
 ## Code
 
@@ -19,6 +25,11 @@ Classes:
 `</div>`
 
 `<div class="infoBox-tips">`
+`   <h3>Headline</h3>`
+`   <p>Content.</p>`
+`</div>`
+
+`<div class="infoBox-info">`
 `   <h3>Headline</h3>`
 `   <p>Content.</p>`
 `</div>`
